@@ -9,7 +9,7 @@ public class Rectangle {
     /**
      * Creates a rectangle.
      *
-     * @param width the rectangle's width
+     * @param width  the rectangle's width
      * @param height the rectangle's height
      */
     public Rectangle(double width, double height) {
